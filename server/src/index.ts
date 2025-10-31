@@ -17,4 +17,6 @@ app.get("/", (req: Request, res: Response) => {
     res.send("chat app");
 });
 
+app.set('port', (process.env.PORT || 3000));
+
 app.listen(process.env.PORT, () => console.log(`Server started on http://localhost:${process.env.PORT}`));
